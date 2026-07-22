@@ -80,7 +80,20 @@ All launcher files are stored in the standard Minecraft directory:
 
 ### 📄 License
 
-This project is provided as-is for personal use and modification.
+This project is licensed under the **GNU General Public License v3.0** (GPL-3.0).
+
+You are free to:
+- ✅ Use, modify, and distribute this software
+- ✅ Use it for commercial purposes
+- ✅ Private use
+
+Under the following conditions:
+- 📋 Include a copy of the license and copyright notice
+- 📖 State changes made to the code
+- 🔓 Disclose source code when distributing
+- 📚 Use the same license (GPL-3.0) for modifications
+
+For more details, see the [LICENSE](LICENSE) file or visit [https://www.gnu.org/licenses/gpl-3.0.html](https://www.gnu.org/licenses/gpl-3.0.html).
 
 ---
 
@@ -135,7 +148,7 @@ pip install pyinstaller
 pyinstaller --onefile --windowed vesta_launcher.py
 ```
 
-При первом запуске скомпили��ованного файла лаунчер автоматически пропишет себя в систему.
+При первом запуске скомпилированного файла лаунчер автоматически пропишет себя в систему.
 
 ### 📁 Структура файлов и конфигурация
 
@@ -149,7 +162,7 @@ pyinstaller --onefile --windowed vesta_launcher.py
 | **Исполняемый файл** | `~/.local/bin/vesta-launcher` | Куда лаунчер копирует себя при автоустановке |
 | **Ярлык Linux** | `~/.local/share/applications/vesta-launcher.desktop` | Файл интеграции в системное меню приложений |
 
-### 🔧 Разраб��тка
+### 🔧 Разработка
 
 - **Язык:** Python 3
 - **Framework GUI:** GTK4 (PyGObject)
@@ -158,7 +171,20 @@ pyinstaller --onefile --windowed vesta_launcher.py
 
 ### 📄 Лицензия
 
-Этот проект предоставляется в том виде, в котором он есть, для личного использования и модификации.
+Этот проект лицензирован под **GNU General Public License v3.0** (GPL-3.0).
+
+Вы можете:
+- ✅ Использовать, изменять и распространять это ПО
+- ✅ Использовать в коммерческих целях
+- ✅ Личное использование
+
+При соблюдении следующих условий:
+- 📋 Включить копию лицензии и уведомление об авторских правах
+- 📖 Указать внесенные изменения в код
+- 🔓 Раскрыть исходный код при распространении
+- 📚 Использовать ту же лицензию (GPL-3.0) для модификаций
+
+Для подробной информации смотрите файл [LICENSE](LICENSE) или посетите [https://www.gnu.org/licenses/gpl-3.0.html](https://www.gnu.org/licenses/gpl-3.0.html).
 
 ---
 
